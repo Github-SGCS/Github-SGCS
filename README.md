@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://media.licdn.com/dms/image/v2/D4E03AQHq6rQOwCwShw/profile-displayphoto-scale_400_400/B4EZi5gUMuGcAg-/0/1755458914315?e=2147483647&v=beta&t=0ORhLDrNGskZ3hHwd5Jg1jSXey4zWorHXmDwmj4fiog" alt="Sam Gresty" width="180" style="border-radius:50%">
+  <img src="https://media.licdn.com/dms/image/v2/D4E03AQFFrsRbfx81kg/profile-displayphoto-scale_400_400/B4EaEIjKxFKMAk-/0/1791144800077?e=1798070400&v=beta&t=QzIjAbozYjWpmbetMQF2HGtOXddyPDTQr3ApfnobDXs" alt="Sam Gresty" width="180" style="border-radius:50%">
 </p>
 
 <h1 align="center">Sam Gresty</h1>
