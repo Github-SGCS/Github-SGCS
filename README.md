@@ -9,9 +9,9 @@ Cyber Security Analyst • Security Engineering • Microsoft Security
 </h3>
 
 <p align="center">
-  <a href="https://sgcs.uk">🌍 Portfolio</a> •
-  <a href="https://radar.sgcs.uk">📡 Archived Projects</a> •
-  <a href="https://radar.sgcs.uk">📡 Current Projects</a> •
+  <a href="https://sgcs.uk">🌍 Portfolio</a> • 
+  <a href="https://radar.sgcs.uk">📡 Archived Projects</a> • 
+  <a href="https://radar.sgcs.uk">📡 Current Projects</a> • 
   <a href="https://linkedin.com/in/samuel-gresty">💼 LinkedIn</a>
 </p>
 
