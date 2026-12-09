@@ -24,7 +24,6 @@ Cyber Security Analyst • Security Engineering • Microsoft Security
 
 ### ⚡ 48%
 False Positive Reduction
-
 Microsoft Sentinel Optimisation
 
 </td>
@@ -32,7 +31,6 @@ Microsoft Sentinel Optimisation
 
 ### 🛡️ 35%
 Backlog Reduction
-
 Vulnerability Management
 
 </td>
@@ -40,7 +38,6 @@ Vulnerability Management
 
 ### 👥 1,800
 Users Supported
-
 Enterprise Security Operations
 
 </td>
@@ -48,7 +45,6 @@ Enterprise Security Operations
 
 ### ✅ CE+
 Cyber Essentials Plus
-
 Technical Lead
 
 </td>
@@ -77,27 +73,27 @@ driving improvements across monitoring, vulnerability management and security go
 <th>Key Technologies</th>
 </tr>
 <tr>
-<td align="center">🟦 Microsoft Security</td>
+<td align="center">Microsoft Security</td>
 <td align="center">Sentinel, Defender XDR, MDE, Intune, Entra ID</td>
 </tr>
 <tr>
-<td align="center">🟪 Detection Engineering</td>
+<td align="center">Detection Engineering</td>
 <td align="center">KQL, Analytics Rules, Threat Hunting</td>
 </tr>
 <tr>
-<td align="center">🟨 Vulnerability Management</td>
+<td align="center">Vulnerability Management</td>
 <td align="center">Rapid7, Nessus, MDVM</td>
 </tr>
 <tr>
-<td align="center">🟧 Security Operations</td>
+<td align="center">Security Operations</td>
 <td align="center">Incident Response, SOC, Malware Analysis</td>
 </tr>
 <tr>
-<td align="center">🟩 Security Automation</td>
+<td align="center">Security Automation</td>
 <td align="center">Python, PowerShell, KQL</td>
 </tr>
 <tr>
-<td align="center">🟥 Governance & Compliance</td>
+<td align="center">Governance & Compliance</td>
 <td align="center">Cyber Essentials, ISO 27001</td>
 </tr>
 </table>
