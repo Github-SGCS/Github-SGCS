@@ -1,57 +1,103 @@
 <p align="center">
-  <img src="https://media.licdn.com/dms/image/v2/D4E03AQFFrsRbfx81kg/profile-displayphoto-scale_400_400/B4EaEIjKxFKMAk-/0/1791144800077?e=1798070400&v=beta&t=QzIjAbozYjWpmbetMQF2HGtOXddyPDTQr3ApfnobDXs" alt="Sam Gresty" width="180" style="border-radius:50%">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=1000&color=00C8FF&center=true&vCenter=true&width=900&lines=Cyber+Security+Analyst;Microsoft+Security+Specialist;Detection+Engineering+%7C+Threat+Hunting;Security+Automation+%7C+Vulnerability+Management" alt="Typing SVG" />
 </p>
 
-<h1 align="center">Sam Gresty</h1>
+<h1 align="center">Samuel Gresty</h1>
+
+<h3 align="center">
+Cyber Security Analyst • Security Engineering • Microsoft Security
+</h3>
+
 <p align="center">
-<b>Cybersecurity Analyst | SC-900 Certified</b>
+  <a href="https://sgcs.uk">🌍 Portfolio</a> •
+  <a href="https://radar.sgcs.uk">📡 Security Projects</a> •
+  <a href="https://linkedin.com/in/samuel-gresty">💼 LinkedIn</a>
 </p>
 
----
+<hr>
 
-# 🧠 About me 
-I specialise in identifying, monitoring, and responding to cyber threats, investigating security incidents, and managing vulnerabilities through effective patching. <br>
-Here, you will find a selection of Projects and hand-picked resources that gives you a glimpse into my work and how I approach cybersecurity day to day.
+<h2 align="center">🚀 At A Glance</h2>
 
----
+<table align="center">
+<tr>
+<td align="center" width="25%">
 
-## 🛠 Skills & Tools
+### ⚡ 48%
+False Positive Reduction
 
-**Cybersecurity:** Security Monitoring • Vulnerability Management • Patch Management • Microsoft Admin Suite • Arctic Wolf<br>
-**Cloud & IT:** Azure • Networking • Active Directory • Linux/Windows<br>
-**Programming / Scripting:** PowerShell • KQL • Python<br>
-**Tools & Platforms:** Mimecast • Microsoft Admin Suite • Cisco Umbrella • 4Risk<br>
-**Standards & Auditors:** ISO • Cyber Essentials • CIS Benchmark<br>
+Microsoft Sentinel Optimisation
 
----
+</td>
+<td align="center" width="25%">
 
-## 💻 Projects & Portfolio
+### 🛡️ 35%
+Backlog Reduction
 
-> Click the project title to view the repository.
+Vulnerability Management
 
-### Technical Projects
-- [PowerShell Automation]() - PowerShell scripts for security and cloud automation  
-- [KQL Detections]() - Custom KQL queries  
-- [Python Projects](https://github.com/Github-SGCS/Programming-Automation) - A collection of python projects i've created 
-- [SIEM Project]() - Built and configured a Microsoft Sentinel SIEM  
-- [Hybrid Infrastructure Design](https://github.com/Github-SGCS/Cloud/blob/main/Hybrid_Infra_Design.md) - Diagrams and deployment notes for hybrid cloud architecture
-- [Pen-Test Documentation](https://github.com/Github-SGCS/Pen-Testing) - Sample penetration test report
+</td>
+<td align="center" width="25%">
 
-### Governance, Risk & Compliance
-- [Risk Management](https://github.com/Github-SGCS/Risk-Management) - Risk frameworks, appetite statements, and documentation  
-- [Vulnerability Management](https://github.com/Github-SGCS/Vulnerability-Management) - SOPs and reporting workflows  
-- [Policies](https://github.com/Github-SGCS/Policies) - Policies, incident response, and compliance documentation  
-- [Cybersecurity Training](https://github.com/Github-SGCS/Security-Training) - Awareness training modules and presentations  
-- [Malware Handling Guide](https://github.com/Github-SGCS/Malware/blob/main/Handling%20Malware.md) - Malware handling and analysis guide
+### 👥 1,800
+Users Supported
 
+Enterprise Security Operations
 
-### 🌐 Online Portfolio
-- More work and project examples are also on my [website](https://sgcs.uk)
+</td>
+<td align="center" width="25%">
 
----
+### ✅ CE+
+Cyber Essentials Plus
 
-## 🤝 Connect with Me
-- **Website:** [sgcs.uk](https://sgcs.uk)  
-- **LinkedIn:** [Sam Gresty](https://www.linkedin.com/in/samuel-gresty) 
-- **Email:** sam@sgcs.uk
-- **CV:** [Click Here](https://github.com/Github-SGCS/Portfolio/blob/main/Sam_Gresty_CV.pdf)
+Technical Lead
+
+</td>
+</tr>
+</table>
+
+<h2 align="center">👨‍💻 About Me</h2>
+
+<p align="center">
+Cyber Security professional with hands-on experience across security operations,
+vulnerability management, detection engineering and Microsoft security technologies.
+<br><br>
+I enjoy hunting threats, improving detections, automating repetitive security
+processes and translating technical security findings into meaningful business outcomes.
+<br><br>
+Most recently, I independently managed day-to-day cyber security operations for an
+organisation supporting approximately <strong>1,800 users and 400 devices</strong>,
+driving improvements across monitoring, vulnerability management and security governance.
+</p>
+
+<h2 align="center">🎯 Core Security Domains</h2>
+
+<table align="center">
+<tr>
+<th>Domain</th>
+<th>Key Technologies</th>
+</tr>
+<tr>
+<td align="center">🟦 Microsoft Security</td>
+<td align="center">Sentinel, Defender XDR, MDE, Intune, Entra ID</td>
+</tr>
+<tr>
+<td align="center">🟪 Detection Engineering</td>
+<td align="center">KQL, Analytics Rules, Threat Hunting</td>
+</tr>
+<tr>
+<td align="center">🟨 Vulnerability Management</td>
+<td align="center">Rapid7, Nessus, MDVM</td>
+</tr>
+<tr>
+<td align="center">🟧 Security Operations</td>
+<td align="center">Incident Response, SOC, Malware Analysis</td>
+</tr>
+<tr>
+<td align="center">🟩 Security Automation</td>
+<td align="center">Python, PowerShell, KQL</td>
+</tr>
+<tr>
+<td align="center">🟥 Governance & Compliance</td>
+<td align="center">Cyber Essentials, ISO 27001</td>
+</tr>
+</table>
