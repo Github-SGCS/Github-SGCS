@@ -44,9 +44,9 @@ Enterprise Security Operations
 </td>
 <td align="center" width="25%">
 
-### ✅ CE+
-Cyber Essentials Plus
-Technical Lead
+### ✅ CE / CE+
+Business 
+Accreditations 
 
 </td>
 </tr>
