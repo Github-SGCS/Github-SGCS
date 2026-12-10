@@ -45,7 +45,7 @@ Enterprise Security Operations
 <td align="center" width="25%">
 
 ### ✅ CE / CE+
-Business 
+Business<br>
 Accreditations 
 
 </td>
